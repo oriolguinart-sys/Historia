@@ -1,0 +1,6 @@
+{
+  "name": "Repàs d'Història s. XX (2BAT)",
+  "description": "Una aplicació interactiva de repàs d'Història d'Espanya del segle XX per a l'examen de Selectivitat (2BAT), amb quizzes de 20 preguntes aleatòries per bloc i explicacions pedagògiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
